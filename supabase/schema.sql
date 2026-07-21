@@ -1,7 +1,3 @@
--- Run this once in your Supabase project's SQL editor (Dashboard → SQL Editor → New query).
--- Covers both Home (retirement) plans and Investments profiles in one table,
--- distinguished by `type`, so History can show and manage both together.
-
 create extension if not exists "pgcrypto"; -- provides gen_random_uuid()
 
 create table if not exists saved_plans (
@@ -38,7 +34,7 @@ create policy "Users can delete their own saved plans"
   on saved_plans for delete
   using (auth.uid() = user_id);
 
--- Keeps updated_at current on every edit, so "last updated" in the UI is accurate.
+-- Keeps updated_at current on every edit, so last updated in the UI is accurate.
 create or replace function set_updated_at()
 returns trigger as $$
 begin

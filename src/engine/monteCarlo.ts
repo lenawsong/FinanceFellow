@@ -3,7 +3,7 @@ import type { MonteCarloInput, MonteCarloResult } from "./types.js";
 /**
  * Approximate real monthly S&P 500 total-return figures (decimals),
  * covering a range of bull/bear regimes. This is intentionally a small,
- * illustrative sample — a production version should load a full
+ * illustrative sample, a production version should load a full
  * historical monthly-returns dataset (e.g. from Shiller's dataset or a
  * market-data API) rather than hardcoding a handful of values here.
  */

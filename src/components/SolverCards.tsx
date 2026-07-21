@@ -42,7 +42,7 @@ export function SolverCards({ inputs }: SolverCardsProps) {
     try {
       monthlyTakeHome = calculateTakeHome(inputs.salary, inputs.state).takeHome / 12;
     } catch {
-      // unknown state code — skip the realism check rather than crash
+      // unknown state code, skip the realism check rather than crash
     }
     contributionWarning = pmt > monthlyTakeHome;
     contributionNode = (
@@ -67,7 +67,7 @@ export function SolverCards({ inputs }: SolverCardsProps) {
     contributionNode = "Not solvable with these inputs.";
   }
 
-  // --- Required return ---
+  // Required return
   let returnNode: React.ReactNode;
   let returnWarning = false;
   try {
@@ -98,7 +98,7 @@ export function SolverCards({ inputs }: SolverCardsProps) {
     returnNode = "Not solvable with these inputs.";
   }
 
-  // --- Time to goal ---
+  // Time to goal
   let timeNode: React.ReactNode;
   try {
     const years = solveForTime({

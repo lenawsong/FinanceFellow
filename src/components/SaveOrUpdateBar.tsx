@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 
 interface SaveOrUpdateBarProps {
-  /** id of the currently loaded saved plan, if any — enables the "Update" button */
+  /** id of the currently loaded saved plan, if any, enables the "Update" button */
   loadedId: string | null;
   loadedName: string | null;
   onSaveNew: (name: string) => void;

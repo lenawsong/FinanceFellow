@@ -138,7 +138,7 @@ export async function deleteScenario(id: string): Promise<SavedScenario[]> {
   return loadScenarios();
 }
 
-// --- Investment profiles (Investments tab) ---
+// Investment profiles (Investments tab) 
 
 export async function loadInvestmentProfiles(): Promise<SavedInvestmentProfile[]> {
   const rows = await fetchPlans("investment");
@@ -173,7 +173,7 @@ export async function deleteInvestmentProfile(id: string): Promise<SavedInvestme
   return loadInvestmentProfiles();
 }
 
-// --- Chat conversations & messages ---
+// Chat conversations & messages 
 
 export interface ChatMessage {
   id: string;

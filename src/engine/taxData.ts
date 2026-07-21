@@ -37,7 +37,7 @@ export const ADDITIONAL_MEDICARE_THRESHOLD_SINGLE = 200000;
 /**
  * Simplified flat effective state income tax rates by state, applied to
  * gross income. Real state tax codes have their own brackets, deductions,
- * and local taxes (NYC, Philadelphia, etc.) — this is a rough MVP
+ * and local taxes (NYC, Philadelphia, etc.), this is a rough MVP
  * approximation good enough for comparing states directionally, not for
  * precise tax filing.
  */

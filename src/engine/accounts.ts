@@ -39,7 +39,7 @@ export interface AccountScenarioResult {
  *   comparison is apples-to-apples on take-home-pay impact.
  * - Roth contributions are post-tax with tax-free growth and withdrawal.
  * - Taxable account growth is taxed once, at withdrawal, at the long-term
- *   capital gains rate (a simplification — real taxable accounts owe tax
+ *   capital gains rate (a simplification, real taxable accounts owe tax
  *   on dividends/realized gains along the way too).
  */
 export function projectAccountScenario(
@@ -108,7 +108,7 @@ export function projectAccountScenario(
 
 /**
  * Compares all three account types side by side for the same contribution
- * amount, returning after-tax spendable value for each — this is the
+ * amount, returning after-tax spendable value for each, this is the
  * actual "which account wins" comparison the product is built around.
  */
 export function compareAccountTypes(

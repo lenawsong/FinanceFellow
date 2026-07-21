@@ -58,7 +58,7 @@ describe("calculateStateTax and calculateTakeHome", () => {
     const withoutDeduction = calculateTakeHome(140000, "NJ", 0);
     const withDeduction = calculateTakeHome(140000, "NJ", 10000);
     // You have $10k less in your account, but you should keep more than
-    // (takeHomeWithout - 10000) because of the tax savings on that $10k.
+    // (takeHomeWithout: 10000) because of the tax savings on that $10k.
     expect(withDeduction.takeHome).toBeGreaterThan(withoutDeduction.takeHome - 10000);
   });
 });

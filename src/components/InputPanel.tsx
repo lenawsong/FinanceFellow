@@ -14,7 +14,7 @@ export interface PlanInputs {
   state: string;
 }
 
-/** String-keyed draft form of PlanInputs — every numeric field is a free-typing
+/** String-keyed draft form of PlanInputs, every numeric field is a free-typing
  * string so the field can be blank mid-edit instead of snapping to 0. */
 interface DraftInputs {
   currentAge: string;

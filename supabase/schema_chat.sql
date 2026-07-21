@@ -1,6 +1,3 @@
--- Run this in your Supabase SQL editor AFTER schema.sql. Purely additive —
--- doesn't touch saved_plans at all.
-
 create table if not exists chat_conversations (
   id          uuid primary key default gen_random_uuid(),
   user_id     uuid not null references auth.users(id) on delete cascade,

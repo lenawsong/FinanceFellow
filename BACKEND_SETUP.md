@@ -33,12 +33,12 @@ Open `.env` and paste in the two values from step 3:
 VITE_SUPABASE_URL=https://abcdefgh.supabase.co
 VITE_SUPABASE_ANON_KEY=eyJ...
 ```
-`.env` is gitignored — never commit real credentials.
+`.env` is gitignored, never commit real credentials.
 
 ## 5. Enable email/password login (on by default)
 
 Supabase enables email/password auth automatically. By default it requires
-email confirmation before a new account can sign in — you'll get a
+email confirmation before a new account can sign in, you'll get a
 confirmation email when you sign up. For faster local testing, you can
 turn this off: **Authentication → Providers → Email → toggle off "Confirm
 email"** (turn it back on before you ever put this in front of real users).
@@ -56,7 +56,7 @@ This requires a Google Cloud project, separate from Supabase:
 4. Copy the generated **Client ID** and **Client Secret** into that same
    Supabase Google provider screen, and toggle it on
 
-Nothing in the app's code needs to change for this — the "Continue with
+Nothing in the app's code needs to change for this, the "Continue with
 Google" button already calls the right Supabase method; it just won't work
 until the provider is configured on Supabase's side.
 
@@ -72,11 +72,11 @@ land in the app with an empty History tab, ready to save your first plan.
 ## 8. AI chat (optional)
 
 This adds a "Chat with AI" tab where you pick one saved plan and ask
-questions about it. The AI only sees that one plan's data — nothing else,
+questions about it. The AI only sees that one plan's data, nothing else,
 and it's instructed never to invent numbers or discuss anything outside it.
 
 **Database:** run `supabase/schema_chat.sql` in the SQL editor (same place
-as step 3) — it's additive and doesn't touch `saved_plans`.
+as step 3), it's additive and doesn't touch `saved_plans`.
 
 **API key:** get an API key from [console.anthropic.com](https://console.anthropic.com)
 (Anthropic's developer console, separate from your Supabase account). Then:
@@ -89,7 +89,7 @@ as step 3) — it's additive and doesn't touch `saved_plans`.
   which serves the frontend *and* the function together on one port. The
   first time you run it, it'll ask you to log in / link the site. Set your
   key locally by creating a `.env` entry it can read, or use
-  `netlify env:set ANTHROPIC_API_KEY sk-ant-...` — either way, never commit
+  `netlify env:set ANTHROPIC_API_KEY sk-ant-...` either way, never commit
   this key to git.
 - **For production:** in your Netlify site dashboard → Site configuration →
   Environment variables → add `ANTHROPIC_API_KEY` with your real key. This
@@ -99,7 +99,7 @@ as step 3) — it's additive and doesn't touch `saved_plans`.
 **What "no hallucinating" actually means here:** every number the AI can
 reference (required contribution, take-home pay, suggested allocation,
 etc.) was already computed by this app's own tested calculation engine
-before the request is even sent — the AI's job is only to explain those
+before the request is even sent, the AI's job is only to explain those
 numbers in plain language, not calculate anything itself. It's also
 instructed to refuse questions unrelated to the selected plan and to say
 "I don't have that information" rather than guess when something isn't in

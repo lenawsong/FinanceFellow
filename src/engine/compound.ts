@@ -12,7 +12,7 @@ export function annualToMonthlyRate(annualRate: number): number {
 /**
  * How often a nominal annual rate is actually compounded. Distinct from
  * annualToMonthlyRate(), which treats its input as an *effective* annual
- * yield already compounded monthly — this instead treats the rate as a
+ * yield already compounded monthly, this instead treats the rate as a
  * nominal annual rate compounded at the given frequency, matching how
  * banks/bonds typically quote a rate ("4% annual, compounded quarterly").
  */
@@ -34,7 +34,7 @@ export const COMPOUNDING_PERIODS_PER_YEAR: Record<CompoundingFrequency, number> 
 /**
  * Converts a nominal annual rate, compounded at the given frequency, into
  * an equivalent monthly rate. When frequency is "annually", this produces
- * the exact same result as annualToMonthlyRate() — that equivalence is
+ * the exact same result as annualToMonthlyRate(), that equivalence is
  * covered by a test, since it's the thing that guarantees this function is
  * a proper generalization rather than a second, inconsistent definition.
  */
@@ -125,7 +125,7 @@ function projectPhase(
 export interface TwoPhaseProjectionInput {
   currentAge: number;
   retirementAge: number;
-  /** Age to project through, e.g. 90 — models "will the money last" rather than just "will I hit the number" */
+  /** Age to project through, e.g. 90, models "will the money last" rather than just "will I hit the number" */
   planThroughAge: number;
   currentBalance: number;
   monthlyContribution: number;

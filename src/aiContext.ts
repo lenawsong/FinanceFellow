@@ -31,7 +31,7 @@ export type PlanContext = RetirementPlanContext | InvestmentPlanContext;
 
 /**
  * Builds the AI's entire factual context for a retirement plan by calling
- * the same tested engine functions the rest of the app uses — never by
+ * the same tested engine functions the rest of the app uses, never by
  * asking the model to compute anything itself. Any solver that isn't
  * solvable for this plan (e.g. an already-met goal) is simply left null
  * rather than guessed.
@@ -52,7 +52,7 @@ export function buildRetirementContext(scenario: SavedScenario): RetirementPlanC
       annualReturn: inputs.annualReturn,
     });
   } catch {
-    // leave null — not solvable with these inputs
+    // leave null, not solvable with these inputs
   }
 
   let requiredAnnualReturn: number | null = null;
@@ -85,7 +85,7 @@ export function buildRetirementContext(scenario: SavedScenario): RetirementPlanC
   try {
     takeHomeBreakdown = calculateTakeHome(inputs.salary, inputs.state);
   } catch {
-    // leave null — unknown state code, shouldn't happen via the UI's own dropdown
+    // leave null, unknown state code, shouldn't happen via the UI's own dropdown
   }
 
   return {
@@ -101,7 +101,7 @@ export function buildRetirementContext(scenario: SavedScenario): RetirementPlanC
   };
 }
 
-/** Same principle as buildRetirementContext — precomputed, not left to the model. */
+/** Same principle as buildRetirementContext, precomputed, not left to the model. */
 export function buildInvestmentContext(profile: SavedInvestmentProfile): InvestmentPlanContext {
   return {
     planType: "investment",

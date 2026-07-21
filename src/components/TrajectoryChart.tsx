@@ -31,7 +31,7 @@ function toYearlyPoints(trajectory: number[], ages: number[]) {
 }
 
 export function TrajectoryChart({ inputs }: TrajectoryChartProps) {
-  // The chart intentionally ends exactly at the retirement/goal age — we pass
+  // The chart intentionally ends exactly at the retirement/goal age, pass
   // planThroughAge === retirementAge so the engine's preservation phase runs
   // for zero months. (The engine still supports projecting further into
   // retirement; that's just not surfaced in this view for now.)
