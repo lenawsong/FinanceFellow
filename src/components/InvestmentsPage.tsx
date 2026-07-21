@@ -117,7 +117,7 @@ export function InvestmentsPage({ profileToLoad, onSaveNew, onUpdate }: Investme
         <form className="input-panel" onSubmit={handleSubmit}>
           <h2 className="panel-title">Your investment profile</h2>
           <p className="panel-subtitle">
-            A starting point for a conversation with an advisor — not personalized advice.
+            A starting point for a conversation with an advisor, not personalized advice.
           </p>
 
           <label className="field">
@@ -208,7 +208,7 @@ export function InvestmentsPage({ profileToLoad, onSaveNew, onUpdate }: Investme
                 <h2>Suggested allocation</h2>
                 <p className="hero-chart-sub">
                   Based on a classic age-and-risk heuristic ("110 minus your
-                  age," adjusted for risk tolerance and strategy) — a
+                  age," adjusted for risk tolerance and strategy), a
                   transparent starting point, not a personalized
                   recommendation. This isn't financial advice; consider
                   talking to a licensed advisor before acting on it.
@@ -284,7 +284,7 @@ export function InvestmentsPage({ profileToLoad, onSaveNew, onUpdate }: Investme
               </div>
               <p className="account-caveat">
                 Fund tickers shown are generic, well-known index fund
-                examples for illustration only — not a recommendation to buy
+                examples for illustration only, not a recommendation to buy
                 any specific security.
               </p>
             </div>

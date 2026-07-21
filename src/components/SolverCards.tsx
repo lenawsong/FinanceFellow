@@ -119,7 +119,7 @@ export function SolverCards({ inputs }: SolverCardsProps) {
         {Math.abs(diff) > 0.5 && (
           <>
             {" "}
-            — about {Math.abs(diff).toFixed(1)} years{" "}
+             about {Math.abs(diff).toFixed(1)} years{" "}
             {diff > 0 ? "later than" : "earlier than"} your age-{inputs.targetAge}{" "}
             goal.
           </>

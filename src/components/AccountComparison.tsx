@@ -110,7 +110,7 @@ export function AccountComparison({ inputs }: AccountComparisonProps) {
       <p className="account-caveat">
         Assumes a 15% federal retirement-year bracket and 15% federal
         long-term capital gains rate, plus {inputs.state}'s state rate on
-        top of both — a simplification, not tax advice.
+        top of both, a simplification, not tax advice.
       </p>
     </div>
   );

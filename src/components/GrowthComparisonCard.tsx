@@ -154,7 +154,7 @@ export function GrowthComparisonCard({ suggestedAllocation }: GrowthComparisonCa
         <p className="hero-chart-sub">
           See how a starting amount and monthly contribution would grow under
           different strategies, using long-run historical return
-          assumptions — not a prediction of what will actually happen.
+          assumptions, not a prediction of what will actually happen.
         </p>
       </div>
 
